@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moncocon-nail.github.io/sitemap.xml
