@@ -25,7 +25,7 @@ html,body,.mc,.mc *{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .nav{display:flex;align-items:center;gap:40px}.mb{display:none}.bleed{margin-left:-80px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,640px);gap:80px;padding-top:120px}
 .arch{border-radius:999px 999px 0 0;height:780px}
-.vc{display:flex;flex-direction:row-reverse;gap:28px;font-size:28px;padding-top:120px}.vc p{writing-mode:vertical-rl;margin:0;letter-spacing:.3em;line-height:1.6}.vc p+p{margin-top:56px}
+.vc{display:flex;flex-direction:row-reverse;gap:28px;font-size:28px;padding-top:120px}.vc p{writing-mode:vertical-rl;margin:0;letter-spacing:.3em;line-height:1.6}.vc p+p{margin-top:56px}.vc p.sub{font-size:.55em;letter-spacing:.4em;opacity:.72}
 .sc{position:absolute;left:80px;bottom:120px;font-size:76px;white-space:nowrap;z-index:2;margin:0}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:96px;align-items:start}
 .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
@@ -135,7 +135,7 @@ section.mtL,section.mtD,footer.mtL{background:transparent!important}
 @container (max-width:760px){.acp+.gfs{inset:-11px;width:calc(100% + 22px);height:calc(100% + 22px)}}
 
 /* scroll indicator */
-.hero>.vc{grid-row:1;grid-column:1}.hero>.hw{grid-row:1;grid-column:2}
+.hero>.vc{grid-row:1;grid-column:1}.hero>.vc{padding-right:84px}@container (max-width:760px){.hero>.vc{padding-right:0}.scr-t{display:none}}.hero>.hw{grid-row:1;grid-column:2}
 .scr{grid-row:1;grid-column:1;justify-self:end;align-self:end;width:84px;display:flex;flex-direction:column;align-items:center;gap:14px;padding-bottom:4px}
 .scr-t{writing-mode:vertical-rl;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:11px;letter-spacing:.35em;color:#7A6E63}
 .scr-l{position:relative;width:1px;height:88px;overflow:hidden;background:rgba(140,127,114,.25)}
@@ -219,8 +219,8 @@ section.mtL,section.mtD,footer.mtL{background:transparent!important}
 <div class="w" style="z-index:2">
 <div class="hero">
 <div class="vc" style="letter-spacing:.3em">
-<p>指先から、</p>
-<p>美しさを育む。</p>
+<p>大人のための品格を纏う</p>
+<p class="sub">指先から、美しさを育む。</p>
 </div>
 <div class="hw"><svg class="tfs hfs" data-r="22" data-a="1" aria-hidden="true"></svg><div class="ph arch tilt">
 <img class="hz" id="heroimg" src="hero-c2.jpg" alt="パールのチュールに包まれた、透明感のあるピンクのネイル" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 68%;display:block">
